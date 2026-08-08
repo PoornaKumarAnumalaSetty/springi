@@ -41,7 +41,7 @@ A modern, full-stack AI chatbot application built with Spring Boot and React, fe
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Harsha430/springi.git
+git clone https://github.com/PoornaKumarAnumalaSetty/springi.git
 cd springi
 ```
 
